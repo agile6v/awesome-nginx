@@ -307,6 +307,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [nginx-proxy-manager](https://github.com/jc21/nginx-proxy-manager) - Webinterface to manage nginx reverse-proxys with Letsencrypt support.
 * [BunkerWeb](https://github.com/bunkerity/bunkerweb) - Open-source Web Application Firewall and reverse proxy based on NGINX.
 * [Corvus](https://github.com/corvus-gateway/corvus) - Self-hosted web gateway based on OpenResty: reverse proxy with an Nginx Proxy Manager-style console, Let's Encrypt, WAF rules, automatic bans, bot challenge and a waiting room, in one container.
+* [Ingrest](https://github.com/ingrest-dev/ingrest) - Self-hosted server panel for Debian and Ubuntu that serves sites from nginx with Lua modules in its own container: writes plain nginx site files and keeps hand edits to them, tests every change with `nginx -t` before reload, issues ACME certificates, and adds a WAF, rate limits and a proof-of-work challenge.
 * [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) - Automated nginx proxy for Docker containers using docker-gen.
 * [nginx-lua](https://github.com/fabiocicerchia/nginx-lua) - Latest Nginx with LuaJIT on six base distros (Alma, Alpine, Amazon, Debian, Fedora, Ubuntu).
 * [nginx-testing](https://github.com/jirutka/nginx-testing) - Support for integration/acceptance testing of nginx configuration in TypeScript/JavaScript.
