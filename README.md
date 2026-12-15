@@ -334,6 +334,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [NoctHost nginx reverse proxy generator](https://nocthost.com/tools/nginx-reverse-proxy-generator) - Builds an nginx server block that proxies a domain to a local app port, with optional WebSocket headers, a Let's Encrypt TLS block and an HTTP to HTTPS redirect. Runs in the browser, nothing is sent to a server. Free, no signup.
 * [Noust](https://github.com/Perkybeet/noust) - Deploys web apps behind nginx on your own servers: writes each site from a template, edits existing ones with a lossless config parser, tests every change with `nginx -t` before reloading, and never rewrites a site it did not write.
 * [ZeroLog Proxy Converter](https://zerolog.ch/proxy-converter/) - [GitHub](https://github.com/ZerologCH/proxy-converter) - Local-first Rust/WebAssembly tool and offline CLI that converts `nginx.conf` to and from HAProxy, Caddy, Traefik, Envoy, Apache, Kong, APISIX, F5 BIG-IP, NetScaler, and Kubernetes Ingress NGINX to Gateway API with fail-loud security-loss diagnostics and zero server uploads. Free, no signup, MIT licensed.
+* [fail2ban-bot-protection](https://github.com/projectzo-official/fail2ban-bot-protection) - fail2ban and nginx bot-blocking setup that avoids banning real users: human-signal `map` blocks, time-limited jails and a read-only false-positive report. Apache-2.0.
 
 ## Tutorials
 * [Nginx admin guide](https://docs.nginx.com/nginx/admin-guide/) - Nginx and nginx plus admin guide. 
