@@ -336,6 +336,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [Noust](https://github.com/Perkybeet/noust) - Deploys web apps behind nginx on your own servers: writes each site from a template, edits existing ones with a lossless config parser, tests every change with `nginx -t` before reloading, and never rewrites a site it did not write.
 * [ZeroLog Proxy Converter](https://zerolog.ch/proxy-converter/) - [GitHub](https://github.com/ZerologCH/proxy-converter) - Local-first Rust/WebAssembly tool and offline CLI that converts `nginx.conf` to and from HAProxy, Caddy, Traefik, Envoy, Apache, Kong, APISIX, F5 BIG-IP, NetScaler, and Kubernetes Ingress NGINX to Gateway API with fail-loud security-loss diagnostics and zero server uploads. Free, no signup, MIT licensed.
 * [fail2ban-bot-protection](https://github.com/projectzo-official/fail2ban-bot-protection) - fail2ban and nginx bot-blocking setup that avoids banning real users: human-signal `map` blocks, time-limited jails and a read-only false-positive report. Apache-2.0.
+* [Nginx Redirect Generator](https://webpickr.com/tools/nginx-redirect-generator/) - Turns a list of old and new URLs (up to 500) into nginx 301, 302, 307 or 308 rules, rejects redirect loops, warns about chains and prints curl commands to test the result. Runs in the browser, nothing is sent to a server. Free, no signup.
 
 ## Tutorials
 * [Nginx admin guide](https://docs.nginx.com/nginx/admin-guide/) - Nginx and nginx plus admin guide. 
