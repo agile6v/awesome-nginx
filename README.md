@@ -341,6 +341,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [Nginx Redirect Generator](https://webpickr.com/tools/nginx-redirect-generator/) - Turns a list of old and new URLs (up to 500) into nginx 301, 302, 307 or 308 rules, rejects redirect loops, warns about chains and prints curl commands to test the result. Runs in the browser, nothing is sent to a server. Free, no signup.
 * [nginx Support Dates](https://versiondude.net/support/nginx) - Table of every nginx release line since 1.20 with release date, latest patch and end-of-life date, so you can see at a glance whether the version on your server still gets security fixes. Data from endoflife.date, free, no signup.
 * [GMM NGINX Config](https://github.com/JuanTorchia/gmm-nginx-vscode) - [JetBrains](https://github.com/JuanTorchia/gmm-nginx-jetbrains) - Open source nginx language server and linter for VS Code, Open VSX editors and JetBrains IDEs: flags directives in the wrong context, `add_header` inheritance that silently drops headers, known CVEs for your nginx version, and ingress-nginx annotations, as you type. Free, MIT licensed.
+* [Neckrez nginx reverse proxy generator](https://neckrez.tech/tools/nginx-reverse-proxy-generator) - Builds a server block for an app on a local port, with optional Let's Encrypt HTTPS, www redirects, WebSocket, gzip, security headers and rate limiting. Runs in the browser. Free, no signup.
 
 ## Tutorials
 * [Nginx admin guide](https://docs.nginx.com/nginx/admin-guide/) - Nginx and nginx plus admin guide. 
