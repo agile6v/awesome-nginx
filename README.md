@@ -255,6 +255,7 @@ These modules are not distributed with the Nginx source.
 * [lua-resty-upstream-healthcheck](https://github.com/openresty/lua-resty-upstream-healthcheck) - Health Checker for Nginx Upstream Servers in Pure Lua. 
 * [lua-resty-lock](https://github.com/openresty/lua-resty-lock) - Simple nonblocking lock API for ngx_lua based on shared memory dictionaries. 
 * [nginx-lua-waf-kit](https://github.com/fabiocicerchia/nginx-lua-waf-kit) - Opt-in Lua WAF modules for nginx-lua: rate limiting, bot scoring, edge JWT, geo/ASN policy, mirroring.
+* [lua-resty-internetdata](https://github.com/internetdata/lua-resty-internetdata) - Looks up each visitor's IP address and passes the country and network upstream in headers, with rules to refuse visitors by country, ASN, Tor or VPN. Needs an InternetData API key, which is free for the country, network and Tor.
 
 
 ## Built-in Modules
@@ -273,6 +274,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [mqtt5](https://github.com/gallarda/mqtt5) - MQTT 5.0 protocol parser implemented in njs.
 * [babel-preset-njs](https://github.com/jirutka/babel-preset-njs) - A Babel preset for njs - NGINX JavaScript.
 * [njs-typescript-starter](https://github.com/jirutka/njs-typescript-starter) - A starting template for developing njs (NGINX JavaScript) scripts for NGINX server in TypeScript.
+* [InternetData nginx module](https://github.com/internetdata/nginx-plugin) - njs module that looks up each visitor's IP address and passes the country and network upstream in headers, with rules to refuse visitors by country, ASN, Tor or VPN. Needs an InternetData API key, which is free for the country, network and Tor.
 
 ## Tools
 * [nginx-devel-utils](https://github.com/openresty/nginx-devel-utils) - Utilities for nginx module development. 
