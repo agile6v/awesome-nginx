@@ -29,6 +29,7 @@ Feel free to add your project :)
 * [Angie](https://github.com/webserver-llc/angie)
 * [MyGuard NGINX](https://deb.myguard.nl/nginx-modules/)
 * [MyGuard Angie](https://deb.myguard.nl/angie-modules-optimized-extended/)
+* [NginXYZ](https://github.com/SC-MihaiL/NginXYZ) - Statically linked native nginx build for Windows 10/11 with Lua, njs, Brotli, Zstd, GeoIP2 and more; ready-to-use binary in Releases.
 
 ## Embeddable Scripting Languages
 * [lua](https://github.com/openresty/lua-nginx-module)
