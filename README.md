@@ -255,6 +255,7 @@ These modules are not distributed with the Nginx source.
 * [lua-resty-upstream-healthcheck](https://github.com/openresty/lua-resty-upstream-healthcheck) - Health Checker for Nginx Upstream Servers in Pure Lua. 
 * [lua-resty-lock](https://github.com/openresty/lua-resty-lock) - Simple nonblocking lock API for ngx_lua based on shared memory dictionaries. 
 * [nginx-lua-waf-kit](https://github.com/fabiocicerchia/nginx-lua-waf-kit) - Opt-in Lua WAF modules for nginx-lua: rate limiting, bot scoring, edge JWT, geo/ASN policy, mirroring.
+* [lua-resty-internetdata](https://github.com/internetdata/lua-resty-internetdata) - Looks up each visitor's IP address and passes the country and network upstream in headers, with rules to refuse visitors by country, ASN, Tor or VPN. Needs an InternetData API key, which is free for the country, network and Tor.
 
 
 ## Built-in Modules
@@ -273,6 +274,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [mqtt5](https://github.com/gallarda/mqtt5) - MQTT 5.0 protocol parser implemented in njs.
 * [babel-preset-njs](https://github.com/jirutka/babel-preset-njs) - A Babel preset for njs - NGINX JavaScript.
 * [njs-typescript-starter](https://github.com/jirutka/njs-typescript-starter) - A starting template for developing njs (NGINX JavaScript) scripts for NGINX server in TypeScript.
+* [InternetData nginx module](https://github.com/internetdata/nginx-plugin) - njs module that looks up each visitor's IP address and passes the country and network upstream in headers, with rules to refuse visitors by country, ASN, Tor or VPN. Needs an InternetData API key, which is free for the country, network and Tor.
 
 ## Tools
 * [nginx-devel-utils](https://github.com/openresty/nginx-devel-utils) - Utilities for nginx module development. 
@@ -342,6 +344,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [nginx Support Dates](https://versiondude.net/support/nginx) - Table of every nginx release line since 1.20 with release date, latest patch and end-of-life date, so you can see at a glance whether the version on your server still gets security fixes. Data from endoflife.date, free, no signup.
 * [GMM NGINX Config](https://github.com/JuanTorchia/gmm-nginx-vscode) - [JetBrains](https://github.com/JuanTorchia/gmm-nginx-jetbrains) - Open source nginx language server and linter for VS Code, Open VSX editors and JetBrains IDEs: flags directives in the wrong context, `add_header` inheritance that silently drops headers, known CVEs for your nginx version, and ingress-nginx annotations, as you type. Free, MIT licensed.
 * [Vetter](https://vetter.sh/setup/nginx/) - Hourly IP blocklist of attacker addresses with a guide for loading it into nginx as deny rules, refreshed by cron. Free for use on your own systems.
+* [Neckrez nginx reverse proxy generator](https://neckrez.tech/tools/nginx-reverse-proxy-generator) - Builds a server block for an app on a local port, with optional Let's Encrypt HTTPS, www redirects, WebSocket, gzip, security headers and rate limiting. Runs in the browser. Free, no signup.
 
 ## Tutorials
 * [Nginx admin guide](https://docs.nginx.com/nginx/admin-guide/) - Nginx and nginx plus admin guide. 
@@ -358,6 +361,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [One subtraction below zero](https://artigram.cafeboon.com/p/kaytrev) - Interactive explainer of the HTTP/2 flaws nginx fixed on 18 November 2026, with a toy counter you can break, a step-by-step replay of the use-after-free and a check of which fixes your version needs.
 * [Let's Encrypt on Nginx with Certbot](https://bigdomainhost.in/guide-lets-encrypt-certbot-nginx.html) - Step-by-step Certbot setup for Nginx on Ubuntu 24.04/22.04, with DNS and port checks, renewal testing and a table that maps common Certbot errors to their cause.
 * [VPS Nginx reverse proxy and HTTPS guide](https://vpslu.com/reviews/vps-nginx-reverse-proxy-https-guide-2026-12.html) - Chinese walkthrough for proxying a domain to a local port with Nginx, then requesting a Let's Encrypt certificate with Certbot and checking renewal (In Chinese).
+* [Nginx 502 Bad Gateway in Docker: How to Diagnose](https://devsaas.dev/blog/nginx-502-bad-gateway-docker) - Separating host-level from container-level causes of a 502, with the one curl test that tells you which branch you are in before touching proxy_pass.
 
 ## Mailing Lists
 
