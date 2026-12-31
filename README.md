@@ -360,6 +360,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [One subtraction below zero](https://artigram.cafeboon.com/p/kaytrev) - Interactive explainer of the HTTP/2 flaws nginx fixed on 18 November 2026, with a toy counter you can break, a step-by-step replay of the use-after-free and a check of which fixes your version needs.
 * [Let's Encrypt on Nginx with Certbot](https://bigdomainhost.in/guide-lets-encrypt-certbot-nginx.html) - Step-by-step Certbot setup for Nginx on Ubuntu 24.04/22.04, with DNS and port checks, renewal testing and a table that maps common Certbot errors to their cause.
 * [VPS Nginx reverse proxy and HTTPS guide](https://vpslu.com/reviews/vps-nginx-reverse-proxy-https-guide-2026-12.html) - Chinese walkthrough for proxying a domain to a local port with Nginx, then requesting a Let's Encrypt certificate with Certbot and checking renewal (In Chinese).
+* [Nginx 502 Bad Gateway in Docker: How to Diagnose](https://devsaas.dev/blog/nginx-502-bad-gateway-docker) - Separating host-level from container-level causes of a 502, with the one curl test that tells you which branch you are in before touching proxy_pass.
 
 ## Mailing Lists
 
