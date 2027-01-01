@@ -118,6 +118,8 @@ These modules are not distributed with the Nginx source.
 * [iconv-nginx-module](https://github.com/calio/iconv-nginx-module) - a character conversion nginx module using libiconv. 
 * [form-input-nginx-module](https://github.com/calio/form-input-nginx-module) - This is a nginx module that reads HTTP POST and PUT request body encoded in "application/x-www-form-urlencoded", and parse the arguments in request body into nginx variables.. 
 * [ngx-ip2location](https://github.com/chaizhenhua/ngx-ip2location) - Nginx IP2Location Module. 
+* [ip2location-nginx](https://github.com/ip2location/ip2location-nginx) - Official IP2Location module that looks up the geographic location of IPv4 and IPv6 addresses and works with the free IP2Location LITE database.
+* [ip2proxy-nginx](https://github.com/ip2location/ip2proxy-nginx) - Official IP2Proxy module that detects proxies, VPNs and Tor exit nodes from IPv4 and IPv6 addresses; the free IP2Proxy LITE database covers public proxies, web proxies and Tor.
 * [nginx-hmux-module](https://github.com/wangbin579/nginx-hmux-module) - The module implements resin's hmux protocol in nginx. 
 * [nginx_ocsp_proxy-module](https://github.com/kyprizel/nginx_ocsp_proxy-module) - Nginx OCSP processing module designed for response caching. 
 * [nginx-hmac-secure-link](https://github.com/nginx-modules/nginx-hmac-secure-link) - Alternative Nginx secure link module with support for MD5, SHA-1, and SHA-2 hashes. 
