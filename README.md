@@ -172,6 +172,8 @@ These modules are not distributed with the Nginx source.
 * [nginx-error-abuse-module](https://github.com/myguard-labs/nginx-error-abuse-module) - Watches error responses and bans clients that trigger repeated 4xx/5xx abuse.
 * [nginx-cache-turbo-module](https://github.com/myguard-labs/nginx-cache-turbo-module) - Built-in full-page cache for nginx — a tiny Varnish living inside the worker.
 * [nginx-autocert-module](https://github.com/myguard-labs/nginx-autocert-module) - Automatic TLS certificates built into nginx — ACME/Let's Encrypt issuance and renewal, with wildcard, IP-address certs and TLS-ALPN-01.
+* [nginx-autocompression-module](https://github.com/myguard-labs/nginx-autocompress-module) - Deflate-zlibng-brotli-zstd on automatic (based on load/cpu/traffic/browser), witch BREACH guards.
+* [nginx-filter-zlibng-module](https://github.com/myguard-labs/nginx-filter-zlibng2-module) - improved zlib/gzip compression, instead of the zlib-ng patch.
 * [nwall](https://github.com/coalaura/nwall) - Ultra-fast bot-spam filter that cuts resource usage by hard-closing requests via User-Agent and URI rules.
 * [nginx-modsecurity](https://github.com/fabiocicerchia/nginx-modsecurity) - ModSecurity v3 dynamic module for nginx as an artifact - a .so you load into your own nginx.
 * [ngx-tcp-fingerprint](https://github.com/studio-vitalyn/ngx-tcp-fingerprint) - Passive TCP/IP stack fingerprint of the client, read from its SYN (p0f-style: TTL, window, MSS, options, quirks), plus TCP vs TLS round-trip times to spot tunnelled clients.
