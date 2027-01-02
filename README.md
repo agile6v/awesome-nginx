@@ -351,7 +351,7 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [Neckrez nginx reverse proxy generator](https://neckrez.tech/tools/nginx-reverse-proxy-generator) - Builds a server block for an app on a local port, with optional Let's Encrypt HTTPS, www redirects, WebSocket, gzip, security headers and rate limiting. Runs in the browser. Free, no signup.
 
 ## Tutorials
-* [Nginx admin guide](https://docs.nginx.com/nginx/admin-guide/) - Nginx and nginx plus admin guide. 
+* [Nginx admin guide](https://docs.nginx.com/nginx/admin-guide/) - Nginx and nginx plus admin guide. \
 * [Nginx documentation](http://nginx.org/en/docs/) - Nginx documentation introduction. 
 * [Nginx blog](https://www.nginx.com/blog/) - News, views, and how-tos from nginx. 
 * [Nginx beginner’s Guide](http://nginx.org/en/docs/beginners_guide.html) - This guide gives a basic introduction to nginx and describes some simple tasks that can be done with it.
@@ -366,6 +366,8 @@ For more details, see [nginx.org](http://nginx.org/en/docs/).
 * [Let's Encrypt on Nginx with Certbot](https://bigdomainhost.in/guide-lets-encrypt-certbot-nginx.html) - Step-by-step Certbot setup for Nginx on Ubuntu 24.04/22.04, with DNS and port checks, renewal testing and a table that maps common Certbot errors to their cause.
 * [VPS Nginx reverse proxy and HTTPS guide](https://vpslu.com/reviews/vps-nginx-reverse-proxy-https-guide-2026-12.html) - Chinese walkthrough for proxying a domain to a local port with Nginx, then requesting a Let's Encrypt certificate with Certbot and checking renewal (In Chinese).
 * [Nginx 502 Bad Gateway in Docker: How to Diagnose](https://devsaas.dev/blog/nginx-502-bad-gateway-docker) - Separating host-level from container-level causes of a 502, with the one curl test that tells you which branch you are in before touching proxy_pass.
+* [Nginx Recipes](https://nginx.langx.space/en/) - Copy-paste Nginx 1.26–1.27+ configs for real-world problems (reverse proxy, WebSocket, SSL, PHP-FPM, caching, Docker).
+
 
 ## Mailing Lists
 
